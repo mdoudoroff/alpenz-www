@@ -3572,13 +3572,17 @@ summary {
   font-weight: bold;
 }
 .cluster2 {
-  -moz-column-count: 2;
-  column-count: 2;
+  display: grid;
+  /* grid-template-columns: auto auto; */
+  /* -moz-column-count: 2;
+	column-count: 2; */
+  gap: 1em 1em;
 }
-@media only screen and (max-width: 720px) {
+@media only screen and (max-width: 978px) {
   .cluster2 {
-    -moz-column-count: 1;
-    column-count: 1;
+    /* -moz-column-count: 1;
+		column-count: 1; */
+    grid-template-columns: 1fr;
   }
 }
 .clusterentry {
@@ -3630,12 +3634,12 @@ div.grouping {
   break-inside: avoid-column;
   clear: both;
   display: grid;
-  grid-template-columns: auto auto;
+  grid-template-columns: 380px auto;
 }
 div.grouping .bottleCorral {
   /* max-width: 600px; */
-  float: right;
-  text-align: right;
+  /* float: right; */
+  /* text-align: right; */
 }
 @media only screen and (max-width: 720px) {
   div.grouping .bottleCorral {

@@ -295,13 +295,16 @@
 
 .cluster2 {
 
-	-moz-column-count: 2;
-	column-count: 2;
+    display: grid;
+    /* grid-template-columns: auto auto; */
+	/* -moz-column-count: 2;
+	column-count: 2; */
+	gap: 1em 1em;
 
-
-	@media only screen and (max-width: @sizes[mobile])  {
-		-moz-column-count: 1;
-		column-count: 1;
+	@media only screen and (max-width: @sizes[desktop])  {
+		/* -moz-column-count: 1;
+		column-count: 1; */
+		grid-template-columns: 1fr;
 	}
 }
 
@@ -379,13 +382,13 @@ div.grouping {
 	clear: both;
 
 	display: grid;
-	grid-template-columns: auto auto;
+	grid-template-columns: 380px auto;
 
 	// used for index pages
 	.bottleCorral {
 		/* max-width: 600px; */
-		float: right;
-		text-align: right;
+		/* float: right; */
+		/* text-align: right; */
 
 		@media only screen and (max-width: @sizes[mobile])  {
 			display: none;

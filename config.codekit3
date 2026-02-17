@@ -7,7 +7,7 @@
       "uuidString" : "B5ADC2AB-4759-4D37-B9EB-92E440ECE0B5"
     }
   ],
-  "creatorBuild" : "34892",
+  "creatorBuild" : "34903",
   "files" : {
     "\/.bust-digest.txt" : {
       "cB" : 0,
@@ -4292,6 +4292,14 @@
       "oAP" : "\/alpenz-download-product-talker\/orchard_pear.talker.pdf",
       "oF" : 0
     },
+    "\/alpenz-download-product-talker\/orchard_quince.one-sheet.pdf" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/alpenz-download-product-talker\/orchard_quince.one-sheet.pdf",
+      "oF" : 0
+    },
     "\/alpenz-download-product-talker\/orchard_quince.talker.pdf" : {
       "cB" : 0,
       "ft" : 8192,
@@ -4968,6 +4976,40 @@
       "ft" : 524288,
       "oA" : 1,
       "oAP" : "\/alpenz-recipes-managed\/0SS9tLbxhV.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/alpenz-recipes-managed\/0ve3hc6VxA.1766168499.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 16908,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/0ve3hc6VxA.1766168499.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/0ve3hc6VxA.1766168499.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 138951,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/0ve3hc6VxA.1766168499.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/0ve3hc6VxA.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/0ve3hc6VxA.drink-photos-min.json",
       "oF" : 0,
       "oO" : 0,
       "oS" : 1
@@ -5910,6 +5952,40 @@
       "ft" : 524288,
       "oA" : 1,
       "oAP" : "\/alpenz-recipes-managed\/3Dx7q9YQpD.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/alpenz-recipes-managed\/3JrYmCJBJg.1766168692.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 13994,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/3JrYmCJBJg.1766168692.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/3JrYmCJBJg.1766168692.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 71056,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/3JrYmCJBJg.1766168692.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/3JrYmCJBJg.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/3JrYmCJBJg.drink-photos-min.json",
       "oF" : 0,
       "oO" : 0,
       "oS" : 1
@@ -8818,6 +8894,40 @@
       "oO" : 0,
       "oS" : 1
     },
+    "\/alpenz-recipes-managed\/926bLRuhEr.1766168521.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 14237,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/926bLRuhEr.1766168521.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/926bLRuhEr.1766168521.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 96674,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/926bLRuhEr.1766168521.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/926bLRuhEr.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/926bLRuhEr.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
     "\/alpenz-recipes-managed\/990KC67mUs.1666043477.drink-photo-thumb.jpg" : {
       "ft" : 16384,
       "iS" : 17499,
@@ -11150,6 +11260,40 @@
       "oO" : 0,
       "oS" : 1
     },
+    "\/alpenz-recipes-managed\/CdpwRSNltM.1766168458.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 13934,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/CdpwRSNltM.1766168458.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/CdpwRSNltM.1766168458.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 85082,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/CdpwRSNltM.1766168458.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/CdpwRSNltM.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/CdpwRSNltM.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
     "\/alpenz-recipes-managed\/cioUoVBbwo.1666043479.drink-photo-thumb.jpg" : {
       "ft" : 16384,
       "iS" : 20489,
@@ -12984,6 +13128,40 @@
       "oO" : 0,
       "oS" : 1
     },
+    "\/alpenz-recipes-managed\/DUupTrvgYh.1766168986.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 18172,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/DUupTrvgYh.1766168986.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/DUupTrvgYh.1766168986.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 110882,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/DUupTrvgYh.1766168986.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/DUupTrvgYh.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/DUupTrvgYh.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
     "\/alpenz-recipes-managed\/DVRfJXEtmy.1666043479.drink-photo-thumb.jpg" : {
       "ft" : 16384,
       "iS" : 22059,
@@ -14038,6 +14216,74 @@
       "oO" : 0,
       "oS" : 1
     },
+    "\/alpenz-recipes-managed\/eWbj5y6ZaA.1766168966.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 13396,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/eWbj5y6ZaA.1766168966.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/eWbj5y6ZaA.1766168966.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 64595,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/eWbj5y6ZaA.1766168966.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/eWbj5y6ZaA.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/eWbj5y6ZaA.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/alpenz-recipes-managed\/ewzhYX9suW.1766168787.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 22639,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/ewzhYX9suW.1766168787.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/ewzhYX9suW.1766168787.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 177225,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/ewzhYX9suW.1766168787.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/ewzhYX9suW.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/ewzhYX9suW.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
     "\/alpenz-recipes-managed\/F2nhhkkYyF.1758659097.drink-photo-thumb.jpg" : {
       "ft" : 16384,
       "iS" : 18801,
@@ -14406,6 +14652,40 @@
       "oO" : 0,
       "oS" : 1
     },
+    "\/alpenz-recipes-managed\/fn7id05ip2.1766168754.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 17331,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/fn7id05ip2.1766168754.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/fn7id05ip2.1766168754.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 124465,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/fn7id05ip2.1766168754.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/fn7id05ip2.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/fn7id05ip2.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
     "\/alpenz-recipes-managed\/fnaugMxHBz.1754597672.drink-photo-thumb.jpg" : {
       "ft" : 16384,
       "iS" : 11750,
@@ -14736,6 +15016,40 @@
       "ft" : 524288,
       "oA" : 1,
       "oAP" : "\/alpenz-recipes-managed\/fRYKBoSwZs.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/alpenz-recipes-managed\/FRzdIscqlh.1766168901.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 17069,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/FRzdIscqlh.1766168901.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/FRzdIscqlh.1766168901.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 84643,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/FRzdIscqlh.1766168901.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/FRzdIscqlh.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/FRzdIscqlh.drink-photos-min.json",
       "oF" : 0,
       "oO" : 0,
       "oS" : 1
@@ -15216,6 +15530,40 @@
       "ft" : 524288,
       "oA" : 1,
       "oAP" : "\/alpenz-recipes-managed\/g5e3GXUBmg.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/alpenz-recipes-managed\/gAYQQArfgv.1766168545.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 13360,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/gAYQQArfgv.1766168545.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/gAYQQArfgv.1766168545.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 77979,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/gAYQQArfgv.1766168545.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/gAYQQArfgv.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/gAYQQArfgv.drink-photos-min.json",
       "oF" : 0,
       "oO" : 0,
       "oS" : 1
@@ -17542,6 +17890,40 @@
       "oO" : 0,
       "oS" : 1
     },
+    "\/alpenz-recipes-managed\/iHH4wUYuZv.1766169005.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 16218,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/iHH4wUYuZv.1766169005.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/iHH4wUYuZv.1766169005.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 98271,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/iHH4wUYuZv.1766169005.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/iHH4wUYuZv.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/iHH4wUYuZv.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
     "\/alpenz-recipes-managed\/iifk3BIfPB.1666043478.drink-photo-thumb.jpg" : {
       "ft" : 16384,
       "iS" : 19349,
@@ -19114,6 +19496,40 @@
       "oO" : 0,
       "oS" : 1
     },
+    "\/alpenz-recipes-managed\/jOF2Ie91Z9.1766168820.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 15981,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/jOF2Ie91Z9.1766168820.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/jOF2Ie91Z9.1766168820.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 97062,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/jOF2Ie91Z9.1766168820.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/jOF2Ie91Z9.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/jOF2Ie91Z9.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
     "\/alpenz-recipes-managed\/JPDjrdnRY6.1666043479.drink-photo-thumb.jpg" : {
       "ft" : 16384,
       "iS" : 12804,
@@ -19856,6 +20272,40 @@
       "ft" : 524288,
       "oA" : 1,
       "oAP" : "\/alpenz-recipes-managed\/KDL5GBeSeR.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/alpenz-recipes-managed\/KDmhla1z2n.1766168719.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 18395,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/KDmhla1z2n.1766168719.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/KDmhla1z2n.1766168719.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 115257,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/KDmhla1z2n.1766168719.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/KDmhla1z2n.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/KDmhla1z2n.drink-photos-min.json",
       "oF" : 0,
       "oO" : 0,
       "oS" : 1
@@ -21705,6 +22155,32 @@
       "jF" : 0,
       "oA" : 1,
       "oAP" : "\/alpenz-recipes-managed\/MBirwpnmQS.1743530523.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/MBirwpnmQS.1766168655.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 13637,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/MBirwpnmQS.1766168655.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/MBirwpnmQS.1766168655.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 79323,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/MBirwpnmQS.1766168655.drink-photo.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -25834,6 +26310,32 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/alpenz-recipes-managed\/QIi1pkDU7f.1760545837.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 9812,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/QIi1pkDU7f.1760545837.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/QIi1pkDU7f.1760545837.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 138123,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/QIi1pkDU7f.1760545837.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/alpenz-recipes-managed\/QIi1pkDU7f.drink-photo-thumb.jpg" : {
       "ft" : 16384,
       "iS" : 9247,
@@ -26044,6 +26546,40 @@
       "ft" : 524288,
       "oA" : 1,
       "oAP" : "\/alpenz-recipes-managed\/qKnghIK4uo.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/alpenz-recipes-managed\/qlMuSCqAiF.1761844489.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 12955,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/qlMuSCqAiF.1761844489.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/qlMuSCqAiF.1761844489.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 65480,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/qlMuSCqAiF.1761844489.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/qlMuSCqAiF.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/qlMuSCqAiF.drink-photos-min.json",
       "oF" : 0,
       "oO" : 0,
       "oS" : 1
@@ -30256,6 +30792,40 @@
       "oO" : 0,
       "oS" : 1
     },
+    "\/alpenz-recipes-managed\/V0WuJOrJ6K.1766168926.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 13017,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/V0WuJOrJ6K.1766168926.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/V0WuJOrJ6K.1766168926.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 77678,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/V0WuJOrJ6K.1766168926.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/V0WuJOrJ6K.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/V0WuJOrJ6K.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
     "\/alpenz-recipes-managed\/v2VI2vqzyC.1666043478.drink-photo-thumb.jpg" : {
       "ft" : 16384,
       "iS" : 13922,
@@ -32462,6 +33032,40 @@
       "oO" : 0,
       "oS" : 1
     },
+    "\/alpenz-recipes-managed\/WkJm7lpO9M.1766168948.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 12895,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/WkJm7lpO9M.1766168948.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/WkJm7lpO9M.1766168948.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 73362,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/WkJm7lpO9M.1766168948.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/WkJm7lpO9M.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/WkJm7lpO9M.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
     "\/alpenz-recipes-managed\/woc5ZZy8eM.1666043479.drink-photo-thumb.jpg" : {
       "ft" : 16384,
       "iS" : 23769,
@@ -33084,6 +33688,40 @@
       "ft" : 524288,
       "oA" : 1,
       "oAP" : "\/alpenz-recipes-managed\/x6btCklYl7.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/alpenz-recipes-managed\/x7vuMfsLff.1766168672.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 13204,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/x7vuMfsLff.1766168672.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/x7vuMfsLff.1766168672.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 92132,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/x7vuMfsLff.1766168672.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/x7vuMfsLff.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/x7vuMfsLff.drink-photos-min.json",
       "oF" : 0,
       "oO" : 0,
       "oS" : 1
@@ -33864,6 +34502,40 @@
       "ft" : 524288,
       "oA" : 1,
       "oAP" : "\/alpenz-recipes-managed\/xlKz6z79hW.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/alpenz-recipes-managed\/Xn95zlPZet.1766168840.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 19385,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/Xn95zlPZet.1766168840.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/Xn95zlPZet.1766168840.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 120688,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/Xn95zlPZet.1766168840.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/Xn95zlPZet.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/Xn95zlPZet.drink-photos-min.json",
       "oF" : 0,
       "oO" : 0,
       "oS" : 1
@@ -36144,6 +36816,40 @@
       "ft" : 524288,
       "oA" : 1,
       "oAP" : "\/alpenz-recipes-managed\/ZJgS4Z2H56.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/alpenz-recipes-managed\/ZLTn2uTi8O.1766168863.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 13118,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/ZLTn2uTi8O.1766168863.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/ZLTn2uTi8O.1766168863.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 90153,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/ZLTn2uTi8O.1766168863.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/ZLTn2uTi8O.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/ZLTn2uTi8O.drink-photos-min.json",
       "oF" : 0,
       "oO" : 0,
       "oS" : 1
@@ -53960,12 +54666,12 @@
       "q" : 100,
       "rq" : 75
     },
-    "\/alpenz-web-product-bottle\/chao_do_prado_bucelas_2020.bottle.jpg" : {
+    "\/alpenz-web-product-bottle\/chao_do_prado_bucelas_2022.bottle.jpg" : {
       "ft" : 16384,
       "iS" : 174008,
       "jF" : 0,
       "oA" : 1,
-      "oAP" : "\/alpenz-web-product-bottle\/chao_do_prado_bucelas_2020.bottle.jpg",
+      "oAP" : "\/alpenz-web-product-bottle\/chao_do_prado_bucelas_2022.bottle.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -55338,12 +56044,12 @@
       "q" : 100,
       "rq" : 75
     },
-    "\/alpenz-web-product-bottle\/MP_LCP_2021.bottle.jpg" : {
+    "\/alpenz-web-product-bottle\/MP_LCP_2022.bottle.jpg" : {
       "ft" : 16384,
       "iS" : 558026,
       "jF" : 0,
       "oA" : 1,
-      "oAP" : "\/alpenz-web-product-bottle\/MP_LCP_2021.bottle.jpg",
+      "oAP" : "\/alpenz-web-product-bottle\/MP_LCP_2022.bottle.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -55351,12 +56057,25 @@
       "q" : 100,
       "rq" : 75
     },
-    "\/alpenz-web-product-bottle\/MP_Soifs_2020.bottle.jpg" : {
+    "\/alpenz-web-product-bottle\/MP_Soifs_2021.bottle.jpg" : {
       "ft" : 16384,
       "iS" : 203277,
       "jF" : 0,
       "oA" : 1,
-      "oAP" : "\/alpenz-web-product-bottle\/MP_Soifs_2020.bottle.jpg",
+      "oAP" : "\/alpenz-web-product-bottle\/MP_Soifs_2021.bottle.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-bottle\/MP_Soifs_2022.bottle.jpg" : {
+      "ft" : 16384,
+      "iS" : 203277,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-bottle\/MP_Soifs_2022.bottle.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -55377,12 +56096,25 @@
       "q" : 100,
       "rq" : 75
     },
-    "\/alpenz-web-product-bottle\/murgas_touriga_franca_2019.bottle.jpg" : {
+    "\/alpenz-web-product-bottle\/murgas_bucelas_2021.bottle.jpg" : {
       "ft" : 16384,
-      "iS" : 211414,
+      "iS" : 345646,
       "jF" : 0,
       "oA" : 1,
-      "oAP" : "\/alpenz-web-product-bottle\/murgas_touriga_franca_2019.bottle.jpg",
+      "oAP" : "\/alpenz-web-product-bottle\/murgas_bucelas_2021.bottle.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-bottle\/murgas_touriga_franca_2021.bottle.jpg" : {
+      "ft" : 16384,
+      "iS" : 328425,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-bottle\/murgas_touriga_franca_2021.bottle.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -57353,12 +58085,12 @@
       "q" : 100,
       "rq" : 75
     },
-    "\/alpenz-web-product-context\/chao_do_prado_bucelas_2020.context.jpg" : {
+    "\/alpenz-web-product-context\/chao_do_prado_bucelas_2022.context.jpg" : {
       "ft" : 16384,
       "iS" : 260065,
       "jF" : 0,
       "oA" : 1,
-      "oAP" : "\/alpenz-web-product-context\/chao_do_prado_bucelas_2020.context.jpg",
+      "oAP" : "\/alpenz-web-product-context\/chao_do_prado_bucelas_2022.context.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -58237,12 +58969,12 @@
       "q" : 100,
       "rq" : 75
     },
-    "\/alpenz-web-product-context\/MP_LCP_2021.context.jpg" : {
+    "\/alpenz-web-product-context\/MP_LCP_2022.context.jpg" : {
       "ft" : 16384,
       "iS" : 135695,
       "jF" : 0,
       "oA" : 1,
-      "oAP" : "\/alpenz-web-product-context\/MP_LCP_2021.context.jpg",
+      "oAP" : "\/alpenz-web-product-context\/MP_LCP_2022.context.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -58250,12 +58982,25 @@
       "q" : 100,
       "rq" : 75
     },
-    "\/alpenz-web-product-context\/MP_Soifs_2020.context.jpg" : {
+    "\/alpenz-web-product-context\/MP_Soifs_2021.context.jpg" : {
       "ft" : 16384,
       "iS" : 185387,
       "jF" : 0,
       "oA" : 1,
-      "oAP" : "\/alpenz-web-product-context\/MP_Soifs_2020.context.jpg",
+      "oAP" : "\/alpenz-web-product-context\/MP_Soifs_2021.context.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-context\/MP_Soifs_2022.context.jpg" : {
+      "ft" : 16384,
+      "iS" : 185387,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-context\/MP_Soifs_2022.context.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -58276,12 +59021,25 @@
       "q" : 100,
       "rq" : 75
     },
-    "\/alpenz-web-product-context\/murgas_touriga_franca_2019.context.jpg" : {
+    "\/alpenz-web-product-context\/murgas_bucelas_2021.context.jpg" : {
+      "ft" : 16384,
+      "iS" : 116081,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-context\/murgas_bucelas_2021.context.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-context\/murgas_touriga_franca_2021.context.jpg" : {
       "ft" : 16384,
       "iS" : 74755,
       "jF" : 0,
       "oA" : 1,
-      "oAP" : "\/alpenz-web-product-context\/murgas_touriga_franca_2019.context.jpg",
+      "oAP" : "\/alpenz-web-product-context\/murgas_touriga_franca_2021.context.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -59927,12 +60685,12 @@
       "q" : 100,
       "rq" : 75
     },
-    "\/alpenz-web-product-label\/chao_do_prado_bucelas_2020.label.jpg" : {
+    "\/alpenz-web-product-label\/chao_do_prado_bucelas_2022.label.jpg" : {
       "ft" : 16384,
       "iS" : 207614,
       "jF" : 0,
       "oA" : 1,
-      "oAP" : "\/alpenz-web-product-label\/chao_do_prado_bucelas_2020.label.jpg",
+      "oAP" : "\/alpenz-web-product-label\/chao_do_prado_bucelas_2022.label.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -61500,12 +62258,12 @@
       "q" : 100,
       "rq" : 75
     },
-    "\/alpenz-web-product-label\/MP_LCP_2021.label.jpg" : {
+    "\/alpenz-web-product-label\/MP_LCP_2022.label.jpg" : {
       "ft" : 16384,
       "iS" : 128162,
       "jF" : 0,
       "oA" : 1,
-      "oAP" : "\/alpenz-web-product-label\/MP_LCP_2021.label.jpg",
+      "oAP" : "\/alpenz-web-product-label\/MP_LCP_2022.label.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -61513,12 +62271,25 @@
       "q" : 100,
       "rq" : 75
     },
-    "\/alpenz-web-product-label\/MP_Soifs_2020.label.jpg" : {
+    "\/alpenz-web-product-label\/MP_Soifs_2021.label.jpg" : {
       "ft" : 16384,
       "iS" : 64443,
       "jF" : 0,
       "oA" : 1,
-      "oAP" : "\/alpenz-web-product-label\/MP_Soifs_2020.label.jpg",
+      "oAP" : "\/alpenz-web-product-label\/MP_Soifs_2021.label.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-label\/MP_Soifs_2022.label.jpg" : {
+      "ft" : 16384,
+      "iS" : 64443,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-label\/MP_Soifs_2022.label.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -61539,12 +62310,25 @@
       "q" : 100,
       "rq" : 75
     },
-    "\/alpenz-web-product-label\/murgas_touriga_franca_2019.label.jpg" : {
+    "\/alpenz-web-product-label\/murgas_bucelas_2021.label.jpg" : {
       "ft" : 16384,
-      "iS" : 60921,
+      "iS" : 85331,
       "jF" : 0,
       "oA" : 1,
-      "oAP" : "\/alpenz-web-product-label\/murgas_touriga_franca_2019.label.jpg",
+      "oAP" : "\/alpenz-web-product-label\/murgas_bucelas_2021.label.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-label\/murgas_touriga_franca_2021.label.jpg" : {
+      "ft" : 16384,
+      "iS" : 62480,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-label\/murgas_touriga_franca_2021.label.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -66514,6 +67298,35 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/mixtech-enterprise-alpenz\/recipe-0ve3hc6VxA-1766168499-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-0ve3hc6VxA-1766168499-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-0ve3hc6VxA-1766168499-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-0ve3hc6VxA-1766168499-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-0ve3hc6VxA-1766168499.jpg" : {
+      "ft" : 16384,
+      "iS" : 214133,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-0ve3hc6VxA-1766168499.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/mixtech-enterprise-alpenz\/recipe-1axo5Lzgw7-1666043477-managed.json" : {
       "ft" : 524288,
       "oA" : 1,
@@ -67000,6 +67813,35 @@
       "jF" : 0,
       "oA" : 1,
       "oAP" : "\/mixtech-enterprise-alpenz\/recipe-3Dx7q9YQpD-1666043479.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-3JrYmCJBJg-1766168692-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-3JrYmCJBJg-1766168692-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-3JrYmCJBJg-1766168692-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-3JrYmCJBJg-1766168692-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-3JrYmCJBJg-1766168692.jpg" : {
+      "ft" : 16384,
+      "iS" : 128146,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-3JrYmCJBJg-1766168692.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -68544,6 +69386,35 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/mixtech-enterprise-alpenz\/recipe-926bLRuhEr-1766168521-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-926bLRuhEr-1766168521-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-926bLRuhEr-1766168521-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-926bLRuhEr-1766168521-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-926bLRuhEr-1766168521.jpg" : {
+      "ft" : 16384,
+      "iS" : 185103,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-926bLRuhEr-1766168521.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/mixtech-enterprise-alpenz\/recipe-990KC67mUs-1666043477-managed.json" : {
       "ft" : 524288,
       "oA" : 1,
@@ -69704,6 +70575,35 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/mixtech-enterprise-alpenz\/recipe-CdpwRSNltM-1766168458-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-CdpwRSNltM-1766168458-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-CdpwRSNltM-1766168458-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-CdpwRSNltM-1766168458-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-CdpwRSNltM-1766168458.jpg" : {
+      "ft" : 16384,
+      "iS" : 162515,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-CdpwRSNltM-1766168458.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/mixtech-enterprise-alpenz\/recipe-cioUoVBbwo-1666043479-managed.json" : {
       "ft" : 524288,
       "oA" : 1,
@@ -70640,6 +71540,35 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/mixtech-enterprise-alpenz\/recipe-DUupTrvgYh-1766168986-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-DUupTrvgYh-1766168986-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-DUupTrvgYh-1766168986-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-DUupTrvgYh-1766168986-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-DUupTrvgYh-1766168986.jpg" : {
+      "ft" : 16384,
+      "iS" : 203418,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-DUupTrvgYh-1766168986.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/mixtech-enterprise-alpenz\/recipe-DVRfJXEtmy-1666043479-managed.json" : {
       "ft" : 524288,
       "oA" : 1,
@@ -71220,6 +72149,64 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/mixtech-enterprise-alpenz\/recipe-eWbj5y6ZaA-1766168966-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-eWbj5y6ZaA-1766168966-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-eWbj5y6ZaA-1766168966-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-eWbj5y6ZaA-1766168966-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-eWbj5y6ZaA-1766168966.jpg" : {
+      "ft" : 16384,
+      "iS" : 119335,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-eWbj5y6ZaA-1766168966.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-ewzhYX9suW-1766168787-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-ewzhYX9suW-1766168787-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-ewzhYX9suW-1766168787-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-ewzhYX9suW-1766168787-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-ewzhYX9suW-1766168787.jpg" : {
+      "ft" : 16384,
+      "iS" : 318188,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-ewzhYX9suW-1766168787.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/mixtech-enterprise-alpenz\/recipe-F2nhhkkYyF-1758659097-managed.json" : {
       "ft" : 524288,
       "oA" : 1,
@@ -71423,6 +72410,35 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/mixtech-enterprise-alpenz\/recipe-fn7id05ip2-1766168754-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-fn7id05ip2-1766168754-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-fn7id05ip2-1766168754-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-fn7id05ip2-1766168754-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-fn7id05ip2-1766168754.jpg" : {
+      "ft" : 16384,
+      "iS" : 201484,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-fn7id05ip2-1766168754.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/mixtech-enterprise-alpenz\/recipe-fnaugMxHBz-1754597672-managed.json" : {
       "ft" : 524288,
       "oA" : 1,
@@ -71590,6 +72606,35 @@
       "jF" : 0,
       "oA" : 1,
       "oAP" : "\/mixtech-enterprise-alpenz\/recipe-fRYKBoSwZs-1666043477.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-FRzdIscqlh-1766168901-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-FRzdIscqlh-1766168901-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-FRzdIscqlh-1766168901-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-FRzdIscqlh-1766168901-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-FRzdIscqlh-1766168901.jpg" : {
+      "ft" : 16384,
+      "iS" : 157199,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-FRzdIscqlh-1766168901.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -71851,6 +72896,35 @@
       "jF" : 0,
       "oA" : 1,
       "oAP" : "\/mixtech-enterprise-alpenz\/recipe-g5e3GXUBmg-1666043478.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-gAYQQArfgv-1766168545-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-gAYQQArfgv-1766168545-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-gAYQQArfgv-1766168545-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-gAYQQArfgv-1766168545-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-gAYQQArfgv-1766168545.jpg" : {
+      "ft" : 16384,
+      "iS" : 153365,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-gAYQQArfgv-1766168545.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -73084,6 +74158,35 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/mixtech-enterprise-alpenz\/recipe-iHH4wUYuZv-1766169005-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-iHH4wUYuZv-1766169005-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-iHH4wUYuZv-1766169005-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-iHH4wUYuZv-1766169005-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-iHH4wUYuZv-1766169005.jpg" : {
+      "ft" : 16384,
+      "iS" : 179021,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-iHH4wUYuZv-1766169005.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/mixtech-enterprise-alpenz\/recipe-iifk3BIfPB-1666043478-managed.json" : {
       "ft" : 524288,
       "oA" : 1,
@@ -73896,6 +74999,35 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/mixtech-enterprise-alpenz\/recipe-jOF2Ie91Z9-1766168820-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-jOF2Ie91Z9-1766168820-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-jOF2Ie91Z9-1766168820-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-jOF2Ie91Z9-1766168820-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-jOF2Ie91Z9-1766168820.jpg" : {
+      "ft" : 16384,
+      "iS" : 176581,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-jOF2Ie91Z9-1766168820.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/mixtech-enterprise-alpenz\/recipe-JPDjrdnRY6-1666043479-managed.json" : {
       "ft" : 524288,
       "oA" : 1,
@@ -74266,6 +75398,35 @@
       "jF" : 0,
       "oA" : 1,
       "oAP" : "\/mixtech-enterprise-alpenz\/recipe-KDL5GBeSeR-1666043479.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-KDmhla1z2n-1766168719-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-KDmhla1z2n-1766168719-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-KDmhla1z2n-1766168719-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-KDmhla1z2n-1766168719-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-KDmhla1z2n-1766168719.jpg" : {
+      "ft" : 16384,
+      "iS" : 210295,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-KDmhla1z2n-1766168719.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -75281,6 +76442,35 @@
       "jF" : 0,
       "oA" : 1,
       "oAP" : "\/mixtech-enterprise-alpenz\/recipe-MBirwpnmQS-1743523728.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-MBirwpnmQS-1766168655-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-MBirwpnmQS-1766168655-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-MBirwpnmQS-1766168655-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-MBirwpnmQS-1766168655-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-MBirwpnmQS-1766168655.jpg" : {
+      "ft" : 16384,
+      "iS" : 437170,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-MBirwpnmQS-1766168655.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -77405,6 +78595,35 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/mixtech-enterprise-alpenz\/recipe-QIi1pkDU7f-1760545837-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-QIi1pkDU7f-1760545837-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-QIi1pkDU7f-1760545837-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-QIi1pkDU7f-1760545837-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-QIi1pkDU7f-1760545837.jpg" : {
+      "ft" : 16384,
+      "iS" : 262811,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-QIi1pkDU7f-1760545837.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/mixtech-enterprise-alpenz\/recipe-QipERxw7Hh-1666043477-managed.json" : {
       "ft" : 524288,
       "oA" : 1,
@@ -77485,6 +78704,35 @@
       "jF" : 0,
       "oA" : 1,
       "oAP" : "\/mixtech-enterprise-alpenz\/recipe-qKnghIK4uo-1666043478.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-qlMuSCqAiF-1761844489-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-qlMuSCqAiF-1761844489-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-qlMuSCqAiF-1761844489-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-qlMuSCqAiF-1761844489-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-qlMuSCqAiF-1761844489.jpg" : {
+      "ft" : 16384,
+      "iS" : 119141,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-qlMuSCqAiF-1761844489.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -79696,6 +80944,35 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/mixtech-enterprise-alpenz\/recipe-V0WuJOrJ6K-1766168926-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-V0WuJOrJ6K-1766168926-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-V0WuJOrJ6K-1766168926-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-V0WuJOrJ6K-1766168926-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-V0WuJOrJ6K-1766168926.jpg" : {
+      "ft" : 16384,
+      "iS" : 149165,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-V0WuJOrJ6K-1766168926.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/mixtech-enterprise-alpenz\/recipe-v2VI2vqzyC-1666043478-managed.json" : {
       "ft" : 524288,
       "oA" : 1,
@@ -80885,6 +82162,35 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/mixtech-enterprise-alpenz\/recipe-WkJm7lpO9M-1766168948-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-WkJm7lpO9M-1766168948-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-WkJm7lpO9M-1766168948-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-WkJm7lpO9M-1766168948-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-WkJm7lpO9M-1766168948.jpg" : {
+      "ft" : 16384,
+      "iS" : 134635,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-WkJm7lpO9M-1766168948.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/mixtech-enterprise-alpenz\/recipe-woc5ZZy8eM-1666043479-managed.json" : {
       "ft" : 524288,
       "oA" : 1,
@@ -81226,6 +82532,35 @@
       "jF" : 0,
       "oA" : 1,
       "oAP" : "\/mixtech-enterprise-alpenz\/recipe-x6btCklYl7-1666043479.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-x7vuMfsLff-1766168672-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-x7vuMfsLff-1766168672-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-x7vuMfsLff-1766168672-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-x7vuMfsLff-1766168672-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-x7vuMfsLff-1766168672.jpg" : {
+      "ft" : 16384,
+      "iS" : 172569,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-x7vuMfsLff-1766168672.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -81632,6 +82967,35 @@
       "jF" : 0,
       "oA" : 1,
       "oAP" : "\/mixtech-enterprise-alpenz\/recipe-xlKz6z79hW-1666043478.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-Xn95zlPZet-1766168840-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-Xn95zlPZet-1766168840-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-Xn95zlPZet-1766168840-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-Xn95zlPZet-1766168840-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-Xn95zlPZet-1766168840.jpg" : {
+      "ft" : 16384,
+      "iS" : 226353,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-Xn95zlPZet-1766168840.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -82763,6 +84127,35 @@
       "jF" : 0,
       "oA" : 1,
       "oAP" : "\/mixtech-enterprise-alpenz\/recipe-ZJgS4Z2H56-1666043477.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-ZLTn2uTi8O-1766168863-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-ZLTn2uTi8O-1766168863-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-ZLTn2uTi8O-1766168863-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-ZLTn2uTi8O-1766168863-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-ZLTn2uTi8O-1766168863.jpg" : {
+      "ft" : 16384,
+      "iS" : 217309,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-ZLTn2uTi8O-1766168863.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -84745,6 +86138,14 @@
       "oAP" : "\/product-chao_do_prado_bucelas_2020.html",
       "oF" : 0
     },
+    "\/product-chao_do_prado_bucelas_2022.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/product-chao_do_prado_bucelas_2022.html",
+      "oF" : 0
+    },
     "\/product-chinato.html" : {
       "cB" : 0,
       "ft" : 8192,
@@ -85569,12 +86970,36 @@
       "oAP" : "\/product-mp_lcp_2021.html",
       "oF" : 0
     },
+    "\/product-mp_lcp_2022.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/product-mp_lcp_2022.html",
+      "oF" : 0
+    },
     "\/product-mp_soifs_2020.html" : {
       "cB" : 0,
       "ft" : 8192,
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/product-mp_soifs_2020.html",
+      "oF" : 0
+    },
+    "\/product-mp_soifs_2021.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/product-mp_soifs_2021.html",
+      "oF" : 0
+    },
+    "\/product-mp_soifs_2022.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/product-mp_soifs_2022.html",
       "oF" : 0
     },
     "\/product-murgas_bucelas_2018.html" : {
@@ -85585,12 +87010,28 @@
       "oAP" : "\/product-murgas_bucelas_2018.html",
       "oF" : 0
     },
+    "\/product-murgas_bucelas_2021.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/product-murgas_bucelas_2021.html",
+      "oF" : 0
+    },
     "\/product-murgas_touriga_franca_2019.html" : {
       "cB" : 0,
       "ft" : 8192,
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/product-murgas_touriga_franca_2019.html",
+      "oF" : 0
+    },
+    "\/product-murgas_touriga_franca_2021.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/product-murgas_touriga_franca_2021.html",
       "oF" : 0
     },
     "\/product-novasalus.html" : {
@@ -94173,6 +95614,14 @@
       "oAP" : "\/vintage-2015.html",
       "oF" : 0
     },
+    "\/vintage-2016.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/vintage-2016.html",
+      "oF" : 0
+    },
     "\/vintage-2017.html" : {
       "cB" : 0,
       "ft" : 8192,
@@ -94219,6 +95668,14 @@
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/vintage-2022.html",
+      "oF" : 0
+    },
+    "\/vintage-2023.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/vintage-2023.html",
       "oF" : 0
     },
     "\/vintages-1940s.html" : {
@@ -94623,44 +96080,16 @@
         "active" : 0,
         "optionString" : "{'setWithoutGet': true, 'getWithoutSet': false}"
       },
-      "array-bracket-newline" : {
-        "active" : 0,
-        "optionString" : "{'multiline': true, 'minItems': null}"
-      },
-      "array-bracket-spacing" : {
-        "active" : 0,
-        "optionString" : "'never', {'singleValue': false, 'objectsInArrays': false, 'arraysInArrays': false}"
-      },
       "array-callback-return" : {
         "active" : 0,
         "optionString" : ""
-      },
-      "array-element-newline" : {
-        "active" : 0,
-        "optionString" : "'always'"
       },
       "arrow-body-style" : {
         "active" : 0,
         "optionString" : "'as-needed', {'requireReturnForObjectLiteral': false}"
       },
-      "arrow-parens" : {
-        "active" : 0,
-        "optionString" : "'always'"
-      },
-      "arrow-spacing" : {
-        "active" : 0,
-        "optionString" : "{'before': true, 'after': true}"
-      },
       "block-scoped-var" : {
         "active" : 0
-      },
-      "block-spacing" : {
-        "active" : 0,
-        "optionString" : "'always'"
-      },
-      "brace-style" : {
-        "active" : 0,
-        "optionString" : "'1tbs', {'allowSingleLine': true}"
       },
       "camelcase" : {
         "active" : 0,
@@ -94674,25 +96103,9 @@
         "active" : 0,
         "optionString" : "{'exceptMethods': []}"
       },
-      "comma-dangle" : {
-        "active" : 1,
-        "optionString" : "'never'"
-      },
-      "comma-spacing" : {
-        "active" : 0,
-        "optionString" : "{'before': false, 'after': true}"
-      },
-      "comma-style" : {
-        "active" : 0,
-        "optionString" : "'last'"
-      },
       "complexity" : {
         "active" : 0,
         "optionString" : "20"
-      },
-      "computed-property-spacing" : {
-        "active" : 0,
-        "optionString" : "'never'"
       },
       "consistent-return" : {
         "active" : 0,
@@ -94718,17 +96131,9 @@
       "default-param-last" : {
         "active" : 0
       },
-      "dot-location" : {
-        "active" : 0,
-        "optionString" : "'object'"
-      },
       "dot-notation" : {
         "active" : 0,
         "optionString" : "{'allowKeywords': false}"
-      },
-      "eol-last" : {
-        "active" : 0,
-        "optionString" : "'always'"
       },
       "eqeqeq" : {
         "active" : 0,
@@ -94736,10 +96141,6 @@
       },
       "for-direction" : {
         "active" : 0
-      },
-      "func-call-spacing" : {
-        "active" : 0,
-        "optionString" : "'never'"
       },
       "func-name-matching" : {
         "active" : 0,
@@ -94752,18 +96153,6 @@
       "func-style" : {
         "active" : 0,
         "optionString" : "'expression'"
-      },
-      "function-call-argument-newline" : {
-        "active" : 0,
-        "optionString" : "'always'"
-      },
-      "function-paren-newline" : {
-        "active" : 0,
-        "optionString" : "'multiline'"
-      },
-      "generator-star-spacing" : {
-        "active" : 0,
-        "optionString" : "{'before': true, 'after': false}"
       },
       "getter-return" : {
         "active" : 0,
@@ -94788,41 +96177,9 @@
         "active" : 0,
         "optionString" : "'^[a-z]+([A-Z][a-z]+)*$', {'properties': false, 'onlyDeclarations': true}"
       },
-      "implicit-arrow-linebreak" : {
-        "active" : 0,
-        "optionString" : "'beside'"
-      },
-      "indent" : {
-        "active" : 0,
-        "optionString" : "4, {'SwitchCase': 0, 'VariableDeclarator': 1, 'outerIIFEBody': 1, }"
-      },
       "init-declarations" : {
         "active" : 0,
         "optionString" : "'always',  {'ignoreForLoopInit': true}"
-      },
-      "jsx-quotes" : {
-        "active" : 0,
-        "optionString" : "'prefer-double'"
-      },
-      "key-spacing" : {
-        "active" : 0,
-        "optionString" : "{'singleLine': {'beforeColon': false, 'afterColon': true, 'mode':'strict'}, 'multiLine': {'beforeColon': false, 'afterColon': true, 'align': 'value', 'mode':'minimum'}}"
-      },
-      "keyword-spacing" : {
-        "active" : 0,
-        "optionString" : "{'before': true, 'after': true, 'overrides': {}}"
-      },
-      "linebreak-style" : {
-        "active" : 0,
-        "optionString" : "'unix'"
-      },
-      "lines-around-comment" : {
-        "active" : 0,
-        "optionString" : "{'beforeBlockComment': true}"
-      },
-      "lines-between-class-members" : {
-        "active" : 0,
-        "optionString" : "'always', {exceptAfterSingleLine: false}"
       },
       "logical-assignment-operators" : {
         "active" : 0,
@@ -94835,10 +96192,6 @@
       "max-depth" : {
         "active" : 0,
         "optionString" : "{'max': 4}"
-      },
-      "max-len" : {
-        "active" : 0,
-        "optionString" : "{'code': 80, 'comments': 80, 'tabWidth': 4, 'ignoreUrls': true, 'ignoreStrings': true, 'ignoreTemplateLiterals': true, 'ignoreRegExpLiterals': true}"
       },
       "max-lines" : {
         "active" : 0,
@@ -94860,25 +96213,9 @@
         "active" : 0,
         "optionString" : "{'max': 10}, {'ignoreTopLevelFunctions': true}"
       },
-      "max-statements-per-line" : {
-        "active" : 0,
-        "optionString" : "{'max': 1}"
-      },
-      "multiline-ternary" : {
-        "active" : 0,
-        "optionString" : "'always'"
-      },
       "new-cap" : {
         "active" : 0,
         "optionString" : "{'newIsCap': true, 'capIsNew': true, 'newIsCapExceptions': [], 'capIsNewExceptions': ['Array', 'Boolean', 'Date', 'Error', 'Function', 'Number', 'Object', 'RegExp', 'String', 'Symbol'], 'properties': true}"
-      },
-      "new-parens" : {
-        "active" : 0,
-        "optionString" : ""
-      },
-      "newline-per-chained-call" : {
-        "active" : 0,
-        "optionString" : "{'ignoreChainWithDepth': 2}"
       },
       "no-alert" : {
         "active" : 0
@@ -94911,10 +96248,6 @@
       "no-cond-assign" : {
         "active" : 1,
         "optionString" : "'except-parens'"
-      },
-      "no-confusing-arrow" : {
-        "active" : 0,
-        "optionString" : "{'allowParens': false}"
       },
       "no-console" : {
         "active" : 1,
@@ -95011,19 +96344,9 @@
       "no-extra-label" : {
         "active" : 0
       },
-      "no-extra-parens" : {
-        "active" : 1,
-        "optionString" : "'all', {'conditionalAssign': false, 'returnAssign': false, 'nestedBinaryExpressions': false}"
-      },
-      "no-extra-semi" : {
-        "active" : 1
-      },
       "no-fallthrough" : {
         "active" : 1,
         "optionString" : "{'allowEmptyCase': false}"
-      },
-      "no-floating-decimal" : {
-        "active" : 0
       },
       "no-func-assign" : {
         "active" : 1
@@ -95094,28 +96417,12 @@
         "active" : 0,
         "optionString" : "{'allowEscape': false}"
       },
-      "no-mixed-operators" : {
-        "active" : 0,
-        "optionString" : "{'groups': [['+', '-', '*', '\/', '%', '**'], ['&', '|', '^', '~', '<<', '>>', '>>>'], ['==', '!=', '===', '!==', '>', '>=', '<', '<='], ['&&', '||'], ['in', 'instanceof']], 'allowSamePrecedence': true}"
-      },
-      "no-mixed-spaces-and-tabs" : {
-        "active" : 0,
-        "optionString" : ""
-      },
       "no-multi-assign" : {
         "active" : 0,
         "optionString" : "{'ignoreNonDeclaration': false}"
       },
-      "no-multi-spaces" : {
-        "active" : 0,
-        "optionString" : "{'exceptions': {'Property': true, 'BinaryExpression': false, 'VariableDeclarator': false, 'ImportDeclaration': false}}"
-      },
       "no-multi-str" : {
         "active" : 0
-      },
-      "no-multiple-empty-lines" : {
-        "active" : 0,
-        "optionString" : "{'max': 2, 'maxBOF': 2, 'maxEOF': 2}"
       },
       "no-negated-condition" : {
         "active" : 0
@@ -95131,9 +96438,6 @@
       },
       "no-new-native-nonconstructor" : {
         "active" : 0
-      },
-      "no-new-symbol" : {
-        "active" : 1
       },
       "no-new-wrappers" : {
         "active" : 0
@@ -95228,10 +96532,6 @@
       "no-sparse-arrays" : {
         "active" : 1
       },
-      "no-tabs" : {
-        "active" : 0,
-        "optionString" : ""
-      },
       "no-template-curly-in-string" : {
         "active" : 1
       },
@@ -95243,10 +96543,6 @@
       },
       "no-throw-literal" : {
         "active" : 0
-      },
-      "no-trailing-spaces" : {
-        "active" : 0,
-        "optionString" : "{'skipBlankLines': false}"
       },
       "no-unassigned-vars" : {
         "active" : 0
@@ -95311,6 +96607,9 @@
         "active" : 0,
         "optionString" : "{'functions': true, 'classes': true}"
       },
+      "no-useless-assignment" : {
+        "active" : 1
+      },
       "no-useless-backreference" : {
         "active" : 0
       },
@@ -95352,27 +96651,8 @@
         "active" : 0,
         "optionString" : "{'terms': ['todo', 'fixme', 'xxx'], 'location': 'start'}"
       },
-      "no-whitespace-before-property" : {
-        "active" : 0
-      },
       "no-with" : {
         "active" : 0
-      },
-      "nonblock-statement-body-position" : {
-        "active" : 0,
-        "optionString" : "'beside'"
-      },
-      "object-curly-newline" : {
-        "active" : 0,
-        "optionString" : "{'ObjectExpression': {'multiline': true}, 'ObjectPattern': {'multiline': true}}"
-      },
-      "object-curly-spacing" : {
-        "active" : 0,
-        "optionString" : "'never'"
-      },
-      "object-property-newline" : {
-        "active" : 0,
-        "optionString" : "{'allowMultiplePropertiesPerLine': true}"
       },
       "object-shorthand" : {
         "active" : 0,
@@ -95382,25 +96662,9 @@
         "active" : 0,
         "optionString" : "'always'"
       },
-      "one-var-declaration-per-line" : {
-        "active" : 0,
-        "optionString" : "'always'"
-      },
       "operator-assignment" : {
         "active" : 0,
         "optionString" : "'always'"
-      },
-      "operator-linebreak" : {
-        "active" : 0,
-        "optionString" : "'after', {'overrides': {'?': 'after', '+=': 'none'}}"
-      },
-      "padded-blocks" : {
-        "active" : 0,
-        "optionString" : "{'blocks': 'always', 'switches': 'always', 'classes': 'always'}"
-      },
-      "padding-line-between-statements" : {
-        "active" : 0,
-        "optionString" : "{blankLine: 'always', prev:'*', next:'return'}"
       },
       "prefer-arrow-callback" : {
         "active" : 0
@@ -95444,17 +96708,12 @@
       "prefer-template" : {
         "active" : 0
       },
-      "quote-props" : {
-        "active" : 0,
-        "optionString" : "'always'"
-      },
-      "quotes" : {
-        "active" : 0,
-        "optionString" : "'double', 'avoid-escape'"
+      "preserve-caught-error" : {
+        "active" : 1,
+        "optionString" : "{'requireCatchParameter': false}"
       },
       "radix" : {
-        "active" : 0,
-        "optionString" : "'always'"
+        "active" : 0
       },
       "require-atomic-updates" : {
         "active" : 0,
@@ -95470,22 +96729,6 @@
       "require-yield" : {
         "active" : 0
       },
-      "rest-spread-spacing" : {
-        "active" : 0,
-        "optionString" : "'never'"
-      },
-      "semi" : {
-        "active" : 0,
-        "optionString" : "'always', {'omitLastInOneLineBlock': false}"
-      },
-      "semi-spacing" : {
-        "active" : 0,
-        "optionString" : "{'before': false, 'after': true}"
-      },
-      "semi-style" : {
-        "active" : 0,
-        "optionString" : "'last'"
-      },
       "sort-imports" : {
         "active" : 0,
         "optionString" : "{'ignoreCase': false, 'ignoreMemberSort': true, 'memberSyntaxSortOrder': ['none', 'all', 'multiple', 'single']}"
@@ -95498,48 +96741,12 @@
         "active" : 0,
         "optionString" : "{'ignoreCase': false}"
       },
-      "space-before-blocks" : {
-        "active" : 0,
-        "optionString" : "{'functions': 'always', 'keywords': 'always', 'classes': 'always'}"
-      },
-      "space-before-function-paren" : {
-        "active" : 0,
-        "optionString" : "{'anonymous': 'always', 'named': 'never'}"
-      },
-      "space-in-parens" : {
-        "active" : 0,
-        "optionString" : "'never', {'exceptions': []}"
-      },
-      "space-infix-ops" : {
-        "active" : 0,
-        "optionString" : "{'int32Hint': false}"
-      },
-      "space-unary-ops" : {
-        "active" : 0,
-        "optionString" : "{'words': true, 'nonwords': false, 'overrides': {}}"
-      },
-      "spaced-comment" : {
-        "active" : 0,
-        "optionString" : "'always', {'line': {'markers': ['\/'], 'exceptions': ['-', '+']}, 'block': {'markers': ['!'], 'exceptions': ['*'], 'balanced': false}}"
-      },
       "strict" : {
         "active" : 0,
         "optionString" : "'safe'"
       },
-      "switch-colon-spacing" : {
-        "active" : 0,
-        "optionString" : "{'after': true, 'before': false}"
-      },
       "symbol-description" : {
         "active" : 0
-      },
-      "template-curly-spacing" : {
-        "active" : 0,
-        "optionString" : "'never'"
-      },
-      "template-tag-spacing" : {
-        "active" : 0,
-        "optionString" : "'never'"
       },
       "unicode-bom" : {
         "active" : 0,
@@ -95555,17 +96762,6 @@
       },
       "vars-on-top" : {
         "active" : 0
-      },
-      "wrap-iife" : {
-        "active" : 0,
-        "optionString" : "'outside'"
-      },
-      "wrap-regex" : {
-        "active" : 0
-      },
-      "yield-star-spacing" : {
-        "active" : 0,
-        "optionString" : "{'before': false, 'after': true}"
       },
       "yoda" : {
         "active" : 0,
