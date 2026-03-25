@@ -2708,7 +2708,6 @@ summary {
 }
 .header ul.sotolon {
   margin-top: 37px;
-  margin-left: 150px;
 }
 .header.short {
   position: relative;
@@ -2719,6 +2718,9 @@ summary {
 }
 #menu-main-menu {
   padding-inline: 9px;
+}
+#menu-main-menu.sotolon {
+  padding-left: 200px;
 }
 .header.sotolon {
   height: 118px;

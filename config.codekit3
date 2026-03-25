@@ -33,14 +33,6 @@
       "oAP" : "\/404.html",
       "oF" : 0
     },
-    "\/age-statements.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/age-statements.html",
-      "oF" : 0
-    },
     "\/alpenz-download-product-bottle\/allspice.bottle.375ml.jpg" : {
       "ft" : 16384,
       "iS" : 207716,
@@ -49747,6 +49739,19 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/alpenz-web-map\/chateau_las_collas.devmap.jpg" : {
+      "ft" : 16384,
+      "iS" : 191451,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-map\/chateau_las_collas.devmap.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/alpenz-web-map\/cocchi.devmap.jpg" : {
       "ft" : 16384,
       "iS" : 367523,
@@ -51355,6 +51360,19 @@
       "plM" : 3758088159,
       "prP" : 0
     },
+    "\/alpenz-web-map\/rivesaltes_aop.devmapbase.jpg" : {
+      "ft" : 16384,
+      "iS" : 221239,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-map\/rivesaltes_aop.devmapbase.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/alpenz-web-map\/rivesaltes_aop.mapbase.jpg" : {
       "ft" : 16384,
       "iS" : 199794,
@@ -52365,6 +52383,19 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/alpenz-web-producer-logo\/chateau_las_collas.logo.jpg" : {
+      "ft" : 16384,
+      "iS" : 109647,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-producer-logo\/chateau_las_collas.logo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/alpenz-web-producer-logo\/cocchi.logo.jpg" : {
       "ft" : 16384,
       "iS" : 334969,
@@ -52898,6 +52929,19 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/alpenz-web-producer-people\/chateau_las_collas.people.jpg" : {
+      "ft" : 16384,
+      "iS" : 226235,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-producer-people\/chateau_las_collas.people.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/alpenz-web-producer-people\/cocchi.people.jpg" : {
       "ft" : 16384,
       "iS" : 24384,
@@ -53379,6 +53423,19 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/alpenz-web-producer-place\/chateau_las_collas.place.jpg" : {
+      "ft" : 16384,
+      "iS" : 296638,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-producer-place\/chateau_las_collas.place.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/alpenz-web-producer-place\/cocchi.place.jpg" : {
       "ft" : 16384,
       "iS" : 254251,
@@ -53853,6 +53910,19 @@
       "jF" : 0,
       "oA" : 1,
       "oAP" : "\/alpenz-web-producer-process\/chao_do_prado.process.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-producer-process\/chateau_las_collas.process.jpg" : {
+      "ft" : 16384,
+      "iS" : 131595,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-producer-process\/chateau_las_collas.process.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -58904,6 +58974,97 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/alpenz-web-product-context\/las_collas_1945.context.jpg" : {
+      "ft" : 16384,
+      "iS" : 173000,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-context\/las_collas_1945.context.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-context\/las_collas_1959.context.jpg" : {
+      "ft" : 16384,
+      "iS" : 173000,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-context\/las_collas_1959.context.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-context\/las_collas_1961.context.jpg" : {
+      "ft" : 16384,
+      "iS" : 173000,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-context\/las_collas_1961.context.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-context\/las_collas_1970.context.jpg" : {
+      "ft" : 16384,
+      "iS" : 173000,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-context\/las_collas_1970.context.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-context\/las_collas_1994.context.jpg" : {
+      "ft" : 16384,
+      "iS" : 173000,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-context\/las_collas_1994.context.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-context\/las_collas_1995.context.jpg" : {
+      "ft" : 16384,
+      "iS" : 173000,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-context\/las_collas_1995.context.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-context\/las_collas_2000.context.jpg" : {
+      "ft" : 16384,
+      "iS" : 173000,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-context\/las_collas_2000.context.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/alpenz-web-product-context\/london_dry.context.jpg" : {
       "ft" : 16384,
       "iS" : 193162,
@@ -62134,6 +62295,97 @@
       "jF" : 0,
       "oA" : 1,
       "oAP" : "\/alpenz-web-product-label\/La_Coume_2001.label.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-label\/las_collas_1945.label.jpg" : {
+      "ft" : 16384,
+      "iS" : 136528,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-label\/las_collas_1945.label.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-label\/las_collas_1959.label.jpg" : {
+      "ft" : 16384,
+      "iS" : 136528,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-label\/las_collas_1959.label.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-label\/las_collas_1961.label.jpg" : {
+      "ft" : 16384,
+      "iS" : 136528,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-label\/las_collas_1961.label.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-label\/las_collas_1970.label.jpg" : {
+      "ft" : 16384,
+      "iS" : 136528,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-label\/las_collas_1970.label.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-label\/las_collas_1994.label.jpg" : {
+      "ft" : 16384,
+      "iS" : 136528,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-label\/las_collas_1994.label.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-label\/las_collas_1995.label.jpg" : {
+      "ft" : 16384,
+      "iS" : 136528,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-label\/las_collas_1995.label.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-label\/las_collas_2000.label.jpg" : {
+      "ft" : 16384,
+      "iS" : 136528,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-label\/las_collas_2000.label.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -66649,22 +66901,6 @@
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/image-demo.html",
-      "oF" : 0
-    },
-    "\/images.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/images.html",
-      "oF" : 0
-    },
-    "\/index-mobile.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/index-mobile.html",
       "oF" : 0
     },
     "\/index-offline.html" : {
@@ -84490,14 +84726,6 @@
       "oO" : 0,
       "oS" : 1
     },
-    "\/newyork-form.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/newyork-form.html",
-      "oF" : 0
-    },
     "\/origin-alta_langa_docg.html" : {
       "cB" : 0,
       "ft" : 8192,
@@ -84962,14 +85190,6 @@
       "oAP" : "\/origincat-catalunya-vermouth.html",
       "oF" : 0
     },
-    "\/origincat-catalunya-white_wine.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/origincat-catalunya-white_wine.html",
-      "oF" : 0
-    },
     "\/origincat-collioure_aop-red_wine.html" : {
       "cB" : 0,
       "ft" : 8192,
@@ -85000,14 +85220,6 @@
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/origincat-cotes_catalanes_igp-rancio_sec.html",
-      "oF" : 0
-    },
-    "\/origincat-cotes_de_roussillon_AOP-white_wine.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/origincat-cotes_de_roussillon_AOP-white_wine.html",
       "oF" : 0
     },
     "\/origincat-england-gin.html" : {
@@ -85088,14 +85300,6 @@
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/origincat-isere-floral_herbal_amaro.html",
-      "oF" : 0
-    },
-    "\/origincat-italy-aromatized.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/origincat-italy-aromatized.html",
       "oF" : 0
     },
     "\/origincat-italy-floral_herbal_amaro.html" : {
@@ -85354,14 +85558,6 @@
       "oAP" : "\/origincat-spain-vermouth.html",
       "oF" : 0
     },
-    "\/origincat-spain-white_wine.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/origincat-spain-white_wine.html",
-      "oF" : 0
-    },
     "\/origincat-steiermark-floral_herbal_amaro.html" : {
       "cB" : 0,
       "ft" : 8192,
@@ -85384,14 +85580,6 @@
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/origincat-switzerland-fruit_brandy.html",
-      "oF" : 0
-    },
-    "\/origincat-trentino_alto_adige-aromatized.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/origincat-trentino_alto_adige-aromatized.html",
       "oF" : 0
     },
     "\/origincat-trentino_alto_adige-floral_herbal_amaro.html" : {
@@ -85586,6 +85774,14 @@
       "oAP" : "\/producer-chao_do_prado.html",
       "oF" : 0
     },
+    "\/producer-chateau_las_collas.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/producer-chateau_las_collas.html",
+      "oF" : 0
+    },
     "\/producer-cocchi.html" : {
       "cB" : 0,
       "ft" : 8192,
@@ -85706,12 +85902,12 @@
       "oAP" : "\/producer-etter.html",
       "oF" : 0
     },
-    "\/producer-Guccione.html" : {
+    "\/producer-guccione.html" : {
       "cB" : 0,
       "ft" : 8192,
       "hM" : 0,
       "oA" : 2,
-      "oAP" : "\/producer-Guccione.html",
+      "oAP" : "\/producer-guccione.html",
       "oF" : 0
     },
     "\/producer-hayman_distillers.html" : {
@@ -86128,14 +86324,6 @@
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/product-chamberyzette.html",
-      "oF" : 0
-    },
-    "\/product-chao_do_prado_bucelas_2020.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/product-chao_do_prado_bucelas_2020.html",
       "oF" : 0
     },
     "\/product-chao_do_prado_bucelas_2022.html" : {
@@ -86570,14 +86758,6 @@
       "oAP" : "\/product-espodol_vi_ranci.html",
       "oF" : 0
     },
-    "\/product-etter_edelweiss.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/product-etter_edelweiss.html",
-      "oF" : 0
-    },
     "\/product-etter_kirsch_1949.html" : {
       "cB" : 0,
       "ft" : 8192,
@@ -86882,6 +87062,62 @@
       "oAP" : "\/product-la_coume_2001.html",
       "oF" : 0
     },
+    "\/product-las_collas_1945.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/product-las_collas_1945.html",
+      "oF" : 0
+    },
+    "\/product-las_collas_1959.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/product-las_collas_1959.html",
+      "oF" : 0
+    },
+    "\/product-las_collas_1961.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/product-las_collas_1961.html",
+      "oF" : 0
+    },
+    "\/product-las_collas_1970.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/product-las_collas_1970.html",
+      "oF" : 0
+    },
+    "\/product-las_collas_1994.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/product-las_collas_1994.html",
+      "oF" : 0
+    },
+    "\/product-las_collas_1995.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/product-las_collas_1995.html",
+      "oF" : 0
+    },
+    "\/product-las_collas_2000.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/product-las_collas_2000.html",
+      "oF" : 0
+    },
     "\/product-london_dry.html" : {
       "cB" : 0,
       "ft" : 8192,
@@ -86962,28 +87198,12 @@
       "oAP" : "\/product-mazzura.html",
       "oF" : 0
     },
-    "\/product-mp_lcp_2021.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/product-mp_lcp_2021.html",
-      "oF" : 0
-    },
     "\/product-mp_lcp_2022.html" : {
       "cB" : 0,
       "ft" : 8192,
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/product-mp_lcp_2022.html",
-      "oF" : 0
-    },
-    "\/product-mp_soifs_2020.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/product-mp_soifs_2020.html",
       "oF" : 0
     },
     "\/product-mp_soifs_2021.html" : {
@@ -87016,14 +87236,6 @@
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/product-murgas_bucelas_2021.html",
-      "oF" : 0
-    },
-    "\/product-murgas_touriga_franca_2019.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/product-murgas_touriga_franca_2019.html",
       "oF" : 0
     },
     "\/product-murgas_touriga_franca_2021.html" : {
@@ -89730,6 +89942,14 @@
       "oAP" : "\/recipe-AZIbLhTVwr.html",
       "oF" : 0
     },
+    "\/recipe-AzOnv1vXpP.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/recipe-AzOnv1vXpP.html",
+      "oF" : 0
+    },
     "\/recipe-B5xMGa5Nyp.html" : {
       "cB" : 0,
       "ft" : 8192,
@@ -89744,14 +89964,6 @@
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/recipe-b8TgK1t5a5.html",
-      "oF" : 0
-    },
-    "\/recipe-B97l3v6ucD.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/recipe-B97l3v6ucD.html",
       "oF" : 0
     },
     "\/recipe-BBueIVhCyl.html" : {
@@ -90152,6 +90364,14 @@
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/recipe-DEh9qsxLuO.html",
+      "oF" : 0
+    },
+    "\/recipe-DeJisJzKDf.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/recipe-DeJisJzKDf.html",
       "oF" : 0
     },
     "\/recipe-DHx6xrAPgi.html" : {
@@ -90890,14 +91110,6 @@
       "oAP" : "\/recipe-GqGbaQeiUb.html",
       "oF" : 0
     },
-    "\/recipe-GRZL8aqN4S.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/recipe-GRZL8aqN4S.html",
-      "oF" : 0
-    },
     "\/recipe-GUKHtsm1k0.html" : {
       "cB" : 0,
       "ft" : 8192,
@@ -90920,14 +91132,6 @@
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/recipe-gYnl6W02S9.html",
-      "oF" : 0
-    },
-    "\/recipe-GyvqodJIfB.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/recipe-GyvqodJIfB.html",
       "oF" : 0
     },
     "\/recipe-gzAKyS2sdV.html" : {
@@ -91194,14 +91398,6 @@
       "oAP" : "\/recipe-ieaxsnx3nV.html",
       "oF" : 0
     },
-    "\/recipe-IeMuGAp8C4.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/recipe-IeMuGAp8C4.html",
-      "oF" : 0
-    },
     "\/recipe-igDkoRKdom.html" : {
       "cB" : 0,
       "ft" : 8192,
@@ -91250,14 +91446,6 @@
       "oAP" : "\/recipe-ikfCvvprSL.html",
       "oF" : 0
     },
-    "\/recipe-Im7nWuL05M.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/recipe-Im7nWuL05M.html",
-      "oF" : 0
-    },
     "\/recipe-iMidBsOpKa.html" : {
       "cB" : 0,
       "ft" : 8192,
@@ -91272,14 +91460,6 @@
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/recipe-imNyVSDJoV.html",
-      "oF" : 0
-    },
-    "\/recipe-Inksf9QJY9.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/recipe-Inksf9QJY9.html",
       "oF" : 0
     },
     "\/recipe-iNwu8XA5je.html" : {
@@ -91792,6 +91972,14 @@
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/recipe-LF01s8Nhxz.html",
+      "oF" : 0
+    },
+    "\/recipe-lFFddMQBjh.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/recipe-lFFddMQBjh.html",
       "oF" : 0
     },
     "\/recipe-lfg7DcMY7x.html" : {
@@ -92536,14 +92724,6 @@
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/recipe-oTNjEcbCTn.html",
-      "oF" : 0
-    },
-    "\/recipe-OXN2NxiDyu.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/recipe-OXN2NxiDyu.html",
       "oF" : 0
     },
     "\/recipe-oXQVYTZU1Y.html" : {
@@ -93850,14 +94030,6 @@
       "oAP" : "\/recipe-vVxO6MAIEU.html",
       "oF" : 0
     },
-    "\/recipe-VWjHoYr2N4.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/recipe-VWjHoYr2N4.html",
-      "oF" : 0
-    },
     "\/recipe-vX4dd955tR.html" : {
       "cB" : 0,
       "ft" : 8192,
@@ -94722,14 +94894,6 @@
       "oAP" : "\/recipes.html",
       "oF" : 0
     },
-    "\/recipes2025.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/recipes2025.html",
-      "oF" : 0
-    },
     "\/robots.txt" : {
       "cB" : 0,
       "ft" : 8192,
@@ -95030,30 +95194,6 @@
       "oAP" : "\/video_embed_demo.html",
       "oF" : 0
     },
-    "\/vintage-1894.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/vintage-1894.html",
-      "oF" : 0
-    },
-    "\/vintage-1898.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/vintage-1898.html",
-      "oF" : 0
-    },
-    "\/vintage-1900.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/vintage-1900.html",
-      "oF" : 0
-    },
     "\/vintage-1920.html" : {
       "cB" : 0,
       "ft" : 8192,
@@ -95068,6 +95208,14 @@
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/vintage-1934.html",
+      "oF" : 0
+    },
+    "\/vintage-1945.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/vintage-1945.html",
       "oF" : 0
     },
     "\/vintage-1947.html" : {
@@ -95524,14 +95672,6 @@
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/vintage-2004.html",
-      "oF" : 0
-    },
-    "\/vintage-2005.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 2,
-      "oAP" : "\/vintage-2005.html",
       "oF" : 0
     },
     "\/vintage-2006.html" : {

@@ -48,12 +48,19 @@
 			}
 		}
 
-		.product_text {
+		.product_text_grid {
+			display: grid;
+			grid-template-columns: auto auto;
+			gap: 0.25em;
 
 			@media (width < @sizes[desktop]) {
 				grid-row: 1 / 3;
 				grid-column: 1 / 2;
 			}
+
+		}
+
+		.product_text {
 
 
 			padding: 0 0;
@@ -320,59 +327,59 @@
 
 }
 
-.clusterbottle {
-	display: inline-block;
+// .clusterbottle {
+// 	display: inline-block;
 
-	white-space: nowrap;
+// 	white-space: nowrap;
 
-    position: relative;
+//     position: relative;
 
-	height:70px;
+// 	height:70px;
 
-	background-color: green;
+// 	background-color: green;
 
-	@media only screen and (max-width: @sizes[mobile])  {
-	}
+// 	@media only screen and (max-width: @sizes[mobile])  {
+// 	}
 
-	img {
+// 	img {
 
-		height: 230px;
-		width: auto;
+// 		height: 230px;
+// 		width: auto;
 
-		position: absolute;
+// 		position: absolute;
 
-     	-webkit-transform:translateZ(0);
-     	transform: translate(83px,-72px) rotate(90deg);
+//      	-webkit-transform:translateZ(0);
+//      	transform: translate(83px,-72px) rotate(90deg);
 
-	}
+// 	}
 
-}
+// }
 
-.clusterbottle:after {
-     content: "";
-     float: left;
-     margin-top: 100%;
- }
+// .clusterbottle:after {
+//      content: "";
+//      float: left;
+//      margin-top: 100%;
+//  }
 
-.clusterHeading {
-	margin-bottom: 1em;
-}
+// .clusterHeading {
+// 	margin-bottom: 1em;
+// }
 
-.clusterHeadingHenriques {
-	margin-bottom: 1em;
+// .clusterHeadingHenriques {
+// 	margin-bottom: 1em;
 
-	.product_text {
+// 	.product_text {
 
-		.product_description p {
-			max-width: none !IMPORTANT;
-		}
-	}
+// 		.product_description p {
+// 			max-width: none !IMPORTANT;
+// 		}
+// 	}
 
-	.context {
-		width: 452px !IMPORTANT;
-		background-color: green;
-	}
-}
+// 	.context {
+// 		width: 452px !IMPORTANT;
+// 		background-color: green;
+// 	}
+// }
 
 div.grouping {
  	margin: 1em 0;
