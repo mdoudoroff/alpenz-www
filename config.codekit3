@@ -5126,6 +5126,40 @@
       "oO" : 0,
       "oS" : 1
     },
+    "\/alpenz-recipes-managed\/1d05enR8BZ.1773954057.drink-photo-thumb.jpg" : {
+      "ft" : 16384,
+      "iS" : 14443,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/1d05enR8BZ.1773954057.drink-photo-thumb.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/1d05enR8BZ.1773954057.drink-photo.jpg" : {
+      "ft" : 16384,
+      "iS" : 349845,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/1d05enR8BZ.1773954057.drink-photo.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-recipes-managed\/1d05enR8BZ.drink-photos.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/alpenz-recipes-managed\/1d05enR8BZ.drink-photos-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
     "\/alpenz-recipes-managed\/1hr2lJvz38.1754419824.drink-photo-thumb.jpg" : {
       "ft" : 16384,
       "iS" : 18580,
@@ -51360,19 +51394,6 @@
       "plM" : 3758088159,
       "prP" : 0
     },
-    "\/alpenz-web-map\/rivesaltes_aop.devmapbase.jpg" : {
-      "ft" : 16384,
-      "iS" : 221239,
-      "jF" : 0,
-      "oA" : 1,
-      "oAP" : "\/alpenz-web-map\/rivesaltes_aop.devmapbase.jpg",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "ou" : "lpckwebp-none",
-      "q" : 100,
-      "rq" : 75
-    },
     "\/alpenz-web-map\/rivesaltes_aop.mapbase.jpg" : {
       "ft" : 16384,
       "iS" : 199794,
@@ -56088,6 +56109,19 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/alpenz-web-product-bottle\/menthe_verte.bottle.jpg" : {
+      "ft" : 16384,
+      "iS" : 184523,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-bottle\/menthe_verte.bottle.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/alpenz-web-product-bottle\/miro_extra_seco.bottle.jpg" : {
       "ft" : 16384,
       "iS" : 544426,
@@ -59123,6 +59157,19 @@
       "jF" : 0,
       "oA" : 1,
       "oAP" : "\/alpenz-web-product-context\/mazzura.context.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-context\/menthe_verte.context.jpg" : {
+      "ft" : 16384,
+      "iS" : 267942,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-context\/menthe_verte.context.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -62477,6 +62524,19 @@
       "jF" : 0,
       "oA" : 1,
       "oAP" : "\/alpenz-web-product-label\/mazzura.label.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/alpenz-web-product-label\/menthe_verte.label.jpg" : {
+      "ft" : 16384,
+      "iS" : 190395,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/alpenz-web-product-label\/menthe_verte.label.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -66903,6 +66963,14 @@
       "oAP" : "\/image-demo.html",
       "oF" : 0
     },
+    "\/images.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/images.html",
+      "oF" : 0
+    },
     "\/index-offline.html" : {
       "cB" : 0,
       "ft" : 8192,
@@ -67614,6 +67682,35 @@
       "jF" : 0,
       "oA" : 1,
       "oAP" : "\/mixtech-enterprise-alpenz\/recipe-1cMDI8oKW7-1683651159.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-1d05enR8BZ-1773954057-managed.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-1d05enR8BZ-1773954057-managed-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-1d05enR8BZ-1773954057-static.json" : {
+      "ft" : 524288,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-1d05enR8BZ-1773954057-static-min.json",
+      "oF" : 0,
+      "oO" : 0,
+      "oS" : 1
+    },
+    "\/mixtech-enterprise-alpenz\/recipe-1d05enR8BZ-1773954057.jpg" : {
+      "ft" : 16384,
+      "iS" : 296013,
+      "jF" : 0,
+      "oA" : 1,
+      "oAP" : "\/mixtech-enterprise-alpenz\/recipe-1d05enR8BZ-1773954057.jpg",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -87198,6 +87295,14 @@
       "oAP" : "\/product-mazzura.html",
       "oF" : 0
     },
+    "\/product-menthe_verte.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/product-menthe_verte.html",
+      "oF" : 0
+    },
     "\/product-mp_lcp_2022.html" : {
       "cB" : 0,
       "ft" : 8192,
@@ -88908,6 +89013,14 @@
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/recipe-1cMDI8oKW7.html",
+      "oF" : 0
+    },
+    "\/recipe-1d05enR8BZ.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/recipe-1d05enR8BZ.html",
       "oF" : 0
     },
     "\/recipe-1hr2lJvz38.html" : {
@@ -90636,6 +90749,14 @@
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/recipe-EnoVbL7yAF.html",
+      "oF" : 0
+    },
+    "\/recipe-EOBBAO7OOP.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/recipe-EOBBAO7OOP.html",
       "oF" : 0
     },
     "\/recipe-EP1p1noXLA.html" : {
@@ -92724,6 +92845,14 @@
       "hM" : 0,
       "oA" : 2,
       "oAP" : "\/recipe-oTNjEcbCTn.html",
+      "oF" : 0
+    },
+    "\/recipe-OXdxwbtnrW.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 2,
+      "oAP" : "\/recipe-OXdxwbtnrW.html",
       "oF" : 0
     },
     "\/recipe-oXQVYTZU1Y.html" : {

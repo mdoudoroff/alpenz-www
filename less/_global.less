@@ -15,6 +15,10 @@
 	margin: 0.25in 0 0.5in 0;
 }
 
+html {
+	hanging-punctuation: first last;
+}
+
 body {
 	font-family: @body-font;
 	font-size: 14px;
@@ -30,6 +34,12 @@ body {
 		margin: 0;
 	}
 
+}
+
+div.wrapper {
+	min-block-size: 100svh; 
+	display: grid; 
+	display-template-rows: auto 1fr auto;
 }
 
 
@@ -126,6 +136,8 @@ a {
 	background-color: white;
 	z-index: 999;
 }
+
+p, li, figcaption { text-wrap: pretty; }
 
 .content {
 	background: #fff;
