@@ -36,10 +36,18 @@ body {
 
 }
 
+
 div.wrapper {
 	min-block-size: 100svh; 
 	display: grid; 
-	display-template-rows: auto 1fr auto;
+	grid-template-rows: auto 1fr auto;
+	grid-template-columns: 1fr;
+
+	max-width: 100%;
+}
+
+main {
+	min-width: 0; /* crucial with new grid wrapper to prevent overflow */
 }
 
 
