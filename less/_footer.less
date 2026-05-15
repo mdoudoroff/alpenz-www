@@ -1,21 +1,23 @@
 @import "_config.less";
 
 footer {
-	width: 100%;
-	padding: 27px 0 0 0;
-	background: #fafafa;
-	border-top: 1px solid #e3e3e3;
+
 	position: relative;
 
-	font-size: 12px;
+	background: #fafafa;
+	border-top: 1px solid #e3e3e3;
 
+	padding-block-start: 27px;
+
+	font-size: 12px;
 
 	@media print {
 		display: none;
 	}
 
 	@media only screen and (max-width: @sizes[mobile])  {
-		padding: 1em 0 1em 3px;
+		padding-block: 1em; 
+		padding-inline: 3px;
 	}
 
 	.subfooter {
@@ -27,19 +29,6 @@ footer {
 		grid-column-end: 3;
 
 		padding-inline: 0.5em;
-	}
-
-	small {
-		display: block;
-		float: right;
-		line-height: 37px;
-		color: @grey;
-
-		@media only screen and (max-width: @sizes[mobile])  {
-			// float: none;
-			line-height: inherit;
-		}
-
 	}
 
 	.wrap.clr {
@@ -61,26 +50,21 @@ footer {
 
 
 	.socialIcons {
-		// width: 400px;
-		// float: left;
 		padding-inline: 1em;
+		margin-block-end: 1em;
 
 		@media only screen and (max-width: @sizes[mobile])  {
-			// float: none;
 			width: 100%;
-
 		}
-		margin-bottom: 1em;
 	}
 
 	.footerMenu {
-		width: 530px;
-		width: content-fit;
-		// float: right;
-		padding-inline: 0.5em;
 
 		display: grid;
 		grid-template-columns: 1fr 1fr 1fr;
+
+		width: content-fit;
+		padding-inline: 0.5em;
 
 		ul {
 			margin-right: 1rem;
@@ -99,7 +83,6 @@ footer {
 		h4 {
 
 			font-family: @heading-font;
-
 			font-weight: 700;
 			font-size: 14px;
 			border-bottom: 1px solid @dark_grey;

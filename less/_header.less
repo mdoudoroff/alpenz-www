@@ -13,12 +13,12 @@
 
 .header {
 	width: 100%;
-	// min-width: @site_width;
 	position: relative; // fixed;
 	padding: 0;
 	background: @off-grey;
 	
-	height: 81px; // new header
+	
+	// height: 81px; // new header
 
 	@media only screen and (max-width: @sizes[mobile])  {
 		height: 40px;
@@ -29,32 +29,76 @@
 	@media print {
 		display: none;
 	}
-
-
-
-
-
-	@media print {
-		background: #fff;
-	}
 	
-	&.short {
-		position: relative; // fixed;
-		top: 0;
-		left: 0;
-		z-index: 1000;
-	}
+	// &.short {
+	// 	position: relative; // fixed;
+	// 	top: 0;
+	// 	left: 0;
+	// 	z-index: 1000;
+	// }
 		
+	#headerTopLayer {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		height: 45px;
+		height: auto;
+
+		padding-block: 9px;
+		padding-inline: 9px;
+
+		// background: lightblue;
+	}
+	.special__options {
+		display: flex;
+		justify-content: end;
+		gap: 36px;
+		align-self: flex-end;
+		width: fit-content;
+
+
+		font-family: @nav-font;
+		font-size: 15px;
+		text-transform: uppercase;
+
+		a { 
+			text-decoration: none;
+			
+			&:hover {
+				cursor: pointer;
+			}
+		}	
+
+		@media only screen and (max-width: @sizes[mobile])  {
+			display: none;
+		}
+
+
+	}
+
+	.logotype {
+		width: @logowidth;
+		height: auto;
+		
+
+		@media only screen and (max-width: @sizes[mobile])  {
+			width: calc(@logowidth / 2);
+			margin-inline: auto;
+			margin-top: 4px;
+		}
+	}
+
 	h1,	.logo {
-		display: block;
+		// display: block;
 		width: @logowidth;
 		height: @logoheight;
+		align-self: flex-end;
 
-		line-height: 70px;
+		// line-height: 70px;
 
-		position: absolute;
-		top: 9px; // new header
-		left: 9px; // new header
+		// position: absolute;
+		// top: 9px; // new header
+		// left: 9px; // new header
 
 		@media only screen and (max-width: @sizes[mobile])  {
 
@@ -170,15 +214,15 @@
 		}
 	}
 
-	h2 {
-		float: right;
-		font-size: 20px;
-		font-style: italic;
+	// h2 {
+	// 	float: right;
+	// 	font-size: 20px;
+	// 	font-style: italic;
 
-		@media only screen and (max-width: @sizes[mobile])  {
-			display: none;
-		}
-	}
+	// 	@media only screen and (max-width: @sizes[mobile])  {
+	// 		display: none;
+	// 	}
+	// }
 
 	.toggle__mobile__nav {
 
@@ -220,48 +264,7 @@
 		}
 	}
 	
-	#headerTopLayer {
-		// height: 91px;
-		height: 45px;
-	}
 
-	#searchDropdownNavItem, #downloadCatalogItem {
-		position: absolute;
-		right: 1em;
-		top: 9px;
-
-		font-family: @nav-font;
-		font-size: 15px;
-		text-transform: uppercase;
-
-		a { 
-			display: block;
-			padding: 0;
-			text-decoration: none;
-			position: relative;
-			
-			&:hover {
-				cursor: pointer;
-			}
-		}
-
-		img {
-			vertical-align: middle;
-			margin-right: 3px;	
-		}
-		
-
-		@media only screen and (max-width: @sizes[mobile])  {
-			display: none;
-		}
-
-	}
-
-	#downloadCatalogItem {
-		right: 108px;
-		top: 13px;
-	}
-	
 	/* Main Menu */
 	ul { 
 
@@ -468,7 +471,7 @@
 				display: none;
 			}
 			
-			/* If main menu is hovered, show sub menu, but not sub menu options */
+			/* if main menu is hovered, show sub menu, but not sub menu options */
 			&:hover {
 				
 				ul {
@@ -518,79 +521,77 @@
 
 
 // what is this?
-.navigation {
-	width: 100%;
-	background: @dark_grey;
+// .navigation {
+// 	width: 100%;
+// 	background: @dark_grey;
 	
-	@media print {
-		display: none;
-	}
+// 	@media print {
+// 		display: none;
+// 	}
 	
-	@media only screen and (max-width: @sizes[mobile])  {
-		display: none;
-		width: 100%;
-		position: static;
-		background: #000;
-		margin: 0;
-	}
+// 	@media only screen and (max-width: @sizes[mobile])  {
+// 		display: none;
+// 		width: 100%;
+// 		position: static;
+// 		background: #000;
+// 		margin: 0;
+// 	}
 	
-	&.short {
-		position: relative; // fixed;
-		top: 0;
-		left: 0;
-		z-index: 1000;
-	}
-	
-
-}
+// 	&.short {
+// 		position: relative; // fixed;
+// 		top: 0;
+// 		left: 0;
+// 		z-index: 1000;
+// 	}
+// }
 
 
-.spacer {
-	width: 100%;
-	height: 40px;
-	background: #333;
+// .spacer {
+// 	width: 100%;
+// 	height: 40px;
+// 	background: #333;
 	
-	&.short {
-		position: relative; // fixed;
-		top: 70px;
-		left: 0;
-		z-index: 800;
-	}
-}
+// 	&.short {
+// 		position: relative; // fixed;
+// 		top: 70px;
+// 		left: 0;
+// 		z-index: 800;
+// 	}
+// }
 
 
-.breadcrumb {
-	width: 100%;
-	background: @body_background;
+// .breadcrumb {
+// 	width: 100%;
+// 	background: @body_background;
 	
-	&.short {
-		position: fixed;
-		top: 50px;
-		left: 0;
-		z-index: 500;
-	}
+// 	&.short {
+// 		position: fixed;
+// 		top: 50px;
+// 		left: 0;
+// 		z-index: 500;
+// 	}
 	
-	p {
-		color: #333;
-		font-size: 11px;
-		line-height: @gutter;
-		margin: 0 0 0 0;
-		font-weight: 700;
+// 	p {
+// 		color: #333;
+// 		font-size: 11px;
+// 		line-height: @gutter;
+// 		margin: 0 0 0 0;
+// 		font-weight: 700;
 		
-		a {
-			color: #666;
+// 		a {
+// 			color: #666;
 			
-			&:hover {
-				text-decoration: underline;
-			}
-		}
+// 			&:hover {
+// 				text-decoration: underline;
+// 			}
+// 		}
 
-		@media only screen and (max-width: @sizes[mobile])  {
-			font-size: 12px;
-			text-align: center;
-		}
-	}
-}
+// 		@media only screen and (max-width: @sizes[mobile])  {
+// 			font-size: 12px;
+// 			text-align: center;
+// 		}
+// 	}
+// }
 
 
 
