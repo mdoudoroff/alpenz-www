@@ -2351,6 +2351,11 @@ summary {
   padding-block: 9px;
   padding-inline: 9px;
 }
+@media only screen and (max-width: 720px) {
+  .header #headerTopLayer {
+    padding-block: 0px;
+  }
+}
 .header .special__options {
   display: flex;
   justify-content: end;
@@ -2386,7 +2391,7 @@ summary {
 .header h1,
 .header .logo {
   width: 375px;
-  height: 47px;
+  height: 29px;
   align-self: flex-end;
 }
 @media only screen and (max-width: 720px) {

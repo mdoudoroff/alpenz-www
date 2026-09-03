@@ -3,7 +3,8 @@
 @logowidth: 395px;
 @logoheight: 50px;
 @logowidth: 375px;
-@logoheight: 47px;
+// @logoheight: 47px;
+@logoheight: 29px;
 
 @combologowidth: 284px;
 @combologoheight: 90px;
@@ -47,7 +48,9 @@
 		padding-block: 9px;
 		padding-inline: 9px;
 
-		// background: lightblue;
+		@media only screen and (max-width: @sizes[mobile])  {
+			padding-block: 0px;
+		}
 	}
 	.special__options {
 		display: flex;
