@@ -247,6 +247,9 @@ p, li, figcaption { text-wrap: pretty; }
 		list-style-type: disc;
 		margin: 0 0 20px 20px;
 	}
+	ol {
+		margin: 0 0 20px 20px;
+	}
 	p {
 		font-weight: 300;
 		margin: 0 0 20px 0;
@@ -2018,6 +2021,11 @@ dt {
 dd {
 	padding-left: 2em;
 	margin-bottom: 0.5em;
+	hanging-punctuation: none;
+
+	p:first-letter {
+		text-transform: capitalize;
+	}
 }
 
 

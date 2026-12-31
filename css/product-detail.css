@@ -220,6 +220,9 @@ figcaption {
   list-style-type: disc;
   margin: 0 0 20px 20px;
 }
+.content ol {
+  margin: 0 0 20px 20px;
+}
 .content p {
   font-weight: 300;
   margin: 0 0 20px 0;
@@ -1653,6 +1656,10 @@ dt {
 dd {
   padding-left: 2em;
   margin-bottom: 0.5em;
+  hanging-punctuation: none;
+}
+dd p:first-letter {
+  text-transform: capitalize;
 }
 .contentful {
   font-family: open-sans, sans-serif;
